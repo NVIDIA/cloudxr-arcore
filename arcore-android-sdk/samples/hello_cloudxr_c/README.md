@@ -8,6 +8,13 @@ This a sample ARCore client for AR streaming via NVIDIA CloudXR.  It is designed
 
 This sample was started based on the hello_ar_c sample application from the ARCore SDK.
 
+The sample does not include a Google API key. The Android manifest contains only a
+commented placeholder for integrations that require one. Use your own restricted
+key locally and keep it out of commits. Do not reuse keys from repository history:
+removing a key from source does not revoke it. The owning Google Cloud project
+administrator must delete an exposed key, replacing it first if it is still needed.
+See [Google's API key guidance](https://cloud.google.com/docs/authentication/api-keys-best-practices).
+
 For more details on the overall CloudXR SDK, see the [CloudXR online documentation](https://docs.nvidia.com/cloudxr-sdk/index.html).
 
 ARCore Client Prerequisites
